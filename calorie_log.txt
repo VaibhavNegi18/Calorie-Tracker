@@ -1,0 +1,9 @@
+=== Calorie Tracker Report ===
+Date: 19-10-2025 14:38:55
+
+lunch             300.0 cal
+dinner            1000.0 cal
+----------------------------------------
+Total: 1300.00 cal
+Average: 650.00 cal
+Status:  You stayed WITHIN your daily limit!
